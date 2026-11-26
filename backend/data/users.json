@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e96a4c8d-910a-4b66-87f7-2546d2b08963",
+    "name": "Test Citizen",
+    "email": "citizen1@civicbridge.test",
+    "phone": "9876543210",
+    "password": "$2a$12$mCcmQ/9LG3wNKoeHJJBk.uyL.hISCj/A8xDvGQugRqmLNLiHwhzFe",
+    "role": "citizen",
+    "createdAt": "2026-11-26T16:57:39.482Z"
+  },
+  {
+    "id": "4ba5d038-ed3a-4dba-9193-e4a8ef67d420",
+    "name": "Civic Staff",
+    "email": "staff@civicbridge.test",
+    "phone": "",
+    "password": "$2a$12$fs5P6L3miH2WxH3ZyS0QWeJsoHc6JuZREZprx0tnovfE4VQp69du.",
+    "role": "staff",
+    "createdAt": "2026-11-26T17:15:50.996Z"
+  },
+  {
+    "id": "c9703128-be5b-41c2-815d-fa95a13e8fb5",
+    "name": "Civic Admin",
+    "email": "admin@civicbridge.test",
+    "phone": "",
+    "password": "$2a$12$ms/MBxczFyefQONOI8kn2OnI3xu5/UeIYZ3khBUHUTRlNdEf/yviO",
+    "role": "admin",
+    "createdAt": "2026-11-26T17:15:59.719Z"
+  },
+  {
+    "id": "3f946b70-316e-4190-93dc-cb8918bb4f66",
+    "name": "Second Citizen",
+    "email": "citizen2@civicbridge.test",
+    "phone": "9876543211",
+    "password": "$2a$12$h/eGy4IBPy1JQRGRvpteiu4utlDKhZDWGS39qI1RO4PJCXEuykdyS",
+    "role": "citizen",
+    "createdAt": "2026-11-26T17:19:54.278Z"
+  }
+]
